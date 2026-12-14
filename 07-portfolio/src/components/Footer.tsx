@@ -85,10 +85,10 @@ export default function Footer({ navigate }: FooterProps) {
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                 {[
-                  { label: 'LinkedIn', href: '#' },
+                  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/rafael-santos-b9a79623' },
                   { label: 'GitHub', href: 'https://github.com/RafaBassDev' },
-                  { label: 'Behance', href: '#' },
-                  { label: 'Email', href: 'mailto:' },
+                  { label: 'Behance', href: 'https://www.behance.net/santosrafael' },
+                  { label: 'Email', href: 'mailto:rafabass.dev@gmail.com' },
                 ].map(({ label, href }) => (
                   <a
                     key={label}

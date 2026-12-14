@@ -554,16 +554,44 @@ export default function Home({ navigate }: HomeProps) {
           {[
             {
               title: 'Development',
-              items: ['HTML', 'CSS', 'JavaScript', 'Git', 'GitHub'],
+              items: [
+                'HTML5',
+                'CSS3',
+                'JavaScript',
+                'TypeScript',
+                'React.js',
+                'Tailwind CSS',
+                'REST APIs',
+                'Git & GitHub',
+                'Vercel',
+              ],
+
             },
             {
-              title: 'Design',
-              items: ['Photoshop', 'Illustrator', 'After Effects', 'Premiere', 'Filmora', 'Figma', 'Art Direction', 'Creative Direction'],
+              title: 'Design',          
+              items: [
+                'Photoshop',
+                'Illustrator',
+                'After Effects',
+                'Premiere Pro',
+                'Figma',
+                'UX/UI Design',
+                'Product Design',
+                'Art Direction',
+                'Creative Direction',
+              ],
             },
             {
               title: 'Currently Learning',
-              accent: true,
-              items: ['Python', 'Front-end', 'UX/UI', 'Web Development'],
+              accent: true,             
+              items: [
+                'Python',
+                'Java',
+                'Advanced React',
+                'Software Architecture',
+                'Back-end Development',
+                'Artificial Intelligence',
+              ],
             },
           ].map((group, i) => (
             <div
@@ -830,10 +858,10 @@ export default function Home({ navigate }: HomeProps) {
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
             {[
-              { label: 'LinkedIn', href: '#', note: 'Professional network' },
+              { label: 'LinkedIn', href: 'https://www.linkedin.com/in/rafael-santos-b9a79623', note: 'Professional network' },
               { label: 'GitHub', href: 'https://github.com/RafaBassDev', note: 'Code & projects' },
-              { label: 'Behance', href: '#', note: 'Design portfolio' },
-              { label: 'Email', href: 'mailto:', note: 'Direct contact' },
+              { label: 'Behance', href: 'https://www.behance.net/santosrafael', note: 'Design portfolio' },
+              { label: 'Email', href: 'mailto:rafabass.dev@gmail.com', note: 'Direct contact' },
             ].map(({ label, href, note }, i) => (
               <a
                 key={label}
