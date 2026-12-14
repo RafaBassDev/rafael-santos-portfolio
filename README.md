@@ -15,6 +15,7 @@ Analise e Desenvolvimento de Sistemas - Universidade CEUMA.
 | 05 | React Router e SPA | [Acessar](./05-react-router/) |
 | 06 | Consumo de API Publica | [Acessar](./06-consumo-api/) |
 | 07 | Projeto Final Parcial | [Acessar](./07-portfolio/) |
+| 08 | Deploy e Documentação Final | [Acessar](./08-deploy-documentacao/) |
 
 Cada pasta possui codigo-fonte, configuracoes
 e documentacao individual.
@@ -51,9 +52,9 @@ como aplicacoes independentes.
 
 ## Status
 
-Projeto final parcial funcional.
+Projeto final concluído e publicado em produção.
 
-O deploy em producao sera realizado no entregavel 08.
+[**Acesse o portfólio online**](https://rafael-santos-portfolio-eta.vercel.app/)
 
 ## Autor
 
